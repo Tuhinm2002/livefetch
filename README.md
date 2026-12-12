@@ -277,6 +277,3 @@ livefetch/
 └── README.md
 ```
 
-## License
-
-Add a `LICENSE` file of your choice (MIT is common).
